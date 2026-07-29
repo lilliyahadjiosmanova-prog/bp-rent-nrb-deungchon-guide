@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nrb-deungchon-guide.xyz/sitemap.xml
+Sitemap: https://nrb-deungchon-guide.xyz/sitemap-index.xml
